@@ -1,0 +1,274 @@
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+**/node_modules/
+**/node_modules/**/*
+
+# Package manager locks (optional - some commit these)
+/pnpm-lock.yaml
+/package-lock.json
+/yarn.lock
+
+# Testing
+/coverage
+/.nyc_output
+**/coverage/
+**/.nyc_output/
+
+# Next.js
+/.next/
+/out/
+**/.next/
+**/out/
+
+# Production builds
+/build
+/dist
+**/build/
+**/dist/
+
+# Backend builds
+apps/backend/dist/
+apps/backend/build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.env.local
+.env.production
+.env.development
+.env.test
+**/.env
+**/.env.*
+
+# Blockchain / Foundry
+/contracts/out/
+/contracts/cache/
+/contracts/broadcast/
+/contracts/artifacts/
+/contracts/cache_solidity_fuzzer/
+!contracts/broadcast/**/run-latest.json
+!contracts/broadcast/**/run-*.json
+
+# Forge snapshots
+/contracts/.forge-snapshots/
+/contracts/snapshots/
+
+# Hardhat (if used)
+/contracts/cache_hardhat/
+/contracts/artifacts_hardhat/
+
+# IPFS
+/ipfs/
+.ipfs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+/prisma/*.db
+/prisma/*.db-journal
+apps/backend/prisma/*.db
+apps/backend/prisma/*.db-journal
+
+# Prisma
+apps/backend/prisma/migrations/*.db
+!apps/backend/prisma/migrations/migration_lock.toml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+**/logs/
+**/*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.classpath
+.settings/
+*.code-workspace
+.vscode-test/
+
+# Compiled output
+*.tsbuildinfo
+next-env.d.ts
+*.js.map
+*.d.ts.map
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# Secrets / Keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.private
+*.seed
+**/secrets/
+**/private-keys/
+
+# Docker
+*.dockerignore
+**/docker-compose.override.yml
+**/.docker/
+
+# Certificates
+*.crt
+*.csr
+*.cer
+!infrastructure/nginx/ssl/.gitkeep
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Coverage reports
+.nyc_output/
+coverage/
+**.lcov
+
+# TypeScript
+**/dist/
+**/build/
+**/tsconfig.tsbuildinfo
+
+# ESLint cache
+.eslintcache
+
+# Next.js specific
+.next/
+out/
+build/
+**/.next/
+
+# Turbo (monorepo)
+.turbo/
+**/.turbo/
+
+# Vercel
+.vercel
+**/.vercel
+
+# Render
+.render
+**/.render
+
+# Railway
+.railway
+**/.railway
+
+# Foundry specific
+/contracts/lib/forge-std/
+/contracts/lib/openzeppelin-contracts/
+!contracts/lib/.gitkeep
+
+# Broadcast (deployment history - keep the latest one)
+/contracts/broadcast/*/run-*.json
+!/contracts/broadcast/*/run-latest.json
+
+# Gas reports
+/contracts/gas-reports/
+/contracts/.gas-snapshot
+
+# Generated contract types
+/contracts/src/types/
+/contracts/typechain-types/
+
+# Prisma generated client
+apps/backend/node_modules/.prisma/
+apps/backend/prisma/client/
+
+# Session data
+.session
+.session.lock
+
+# Redis dump
+dump.rdb
+
+# Pnpm store (global)
+.pnpm-store/
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Local Netlify folder
+.netlify
+
+# Gatsby files
+.cache/
+public/
+
+# Vue files
+*.log
+*.temp
+**/dist/
+
+# Svelte files
+.svelte-kit/
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Go (if any)
+*.exe
+*.exe~
+*.test
+*.mod
+*.sum
+
+# Rust (if any)
+target/
+Cargo.lock
+
+# Mobile
+ios/
+android/
+
+# Ruby
+*.gem
+.bundle/
+
+# Elixir
+_build/
+deps/
